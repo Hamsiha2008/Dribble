@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dribbble - Discover Creative Work</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #222;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 5%;
+        }
+
+        .logo {
+            color: #ea4c89;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        .signup {
+            background: #ea4c89;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .search {
+            padding: 16px;
+            width: 350px;
+            max-width: 75%;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+        }
+
+        button {
+            padding: 16px 25px;
+            border: none;
+            border-radius: 30px;
+            background: #ea4c89;
+            color: white;
+            cursor: pointer;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 30px 5%;
+        }
+
+        .card {
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #eee;
+        }
+
+        .art {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        .one { background: #ffd6e7; }
+        .two { background: #d6eaff; }
+        .three { background: #e7dcff; }
+        .four { background: #ffe8c9; }
+        .five { background: #d7f5df; }
+        .six { background: #fbd8d4; }
+
+        .details {
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #fafafa;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 700px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Dribbble</div>
+
+    <div>
+        <a href="#">Inspiration</a>
+        <a href="#">Find Work</a>
+        <a href="#">Learn Design</a>
+        <a href="#">Go Pro</a>
+    </div>
+
+    <div>
+        <a href="#">Sign in</a>
+        <a href="#" class="signup">Sign up</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Discover the World's Top Designers</h1>
+    <p>Explore creative work and get inspired by talented designers.</p>
+
+    <input class="search" type="text"
+           placeholder="Search creative work...">
+    <button>Search</button>
+</section>
+
+<section class="gallery">
+
+    <div class="card">
+        <div class="art one">Creative Design</div>
+        <div class="details">
+            <span>Sarah Design</span>
+            <span>♥ 120</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="art two">UI / UX</div>
+        <div class="details">
+            <span>Alex Morgan</span>
+            <span>♥ 98</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="art three">Brand Identity</div>
+        <div class="details">
+            <span>Emma Studio</span>
+            <span>♥ 156</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="art four">Illustration</div>
+        <div class="details">
+            <span>John Creative</span>
+            <span>♥ 87</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="art five">Web Design</div>
+        <div class="details">
+            <span>Olivia Art</span>
+            <span>♥ 210</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="art six">Digital Art</div>
+        <div class="details">
+            <span>David Design</span>
+            <span>♥ 145</span>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    <h3>Join Dribbble Today!</h3>
+    <p>Created by Hamsiha | Register No: YOUR REGISTER NUMBER</p>
+</footer>
+
+</body>
+</html>
